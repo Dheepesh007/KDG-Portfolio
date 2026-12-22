@@ -1,0 +1,45 @@
+.narrow { display: none; }
+.heading, .filters, .links { display: flex; align-items: center; }
+.heading { justify-content: space-between; flex-wrap: wrap; gap: 1.4rem; margin-bottom: 2.25rem; }
+.filters { gap: .15rem; background: #f4f2fa; padding: 5px; border-radius: 28px; }
+.filters button { border-radius: 22px; min-height: 40px; padding: .6rem 1.1rem; font-weight: 700; font-size: .9rem; color: var(--body); transition: .25s; }
+.filters button:hover { color: var(--purple); }
+.filters button[aria-pressed="true"] { color: white; background: var(--purple); box-shadow: 0 2px 0 #6340c026; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+article { border-radius: 22px; border: 1px solid var(--line); overflow: hidden; display: flex; flex-direction: column; animation: enter .32s ease-out; transition: box-shadow .28s; }
+article:hover { box-shadow: 0 4px 0 #2e14400e; }
+.cover { overflow: hidden; aspect-ratio: 2.15; background: #f2edff; }
+.cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+article:hover img { transform: scale(1.035); }
+.content { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: clamp(1.3rem, 2.3vw, 2rem); padding-bottom: 1.1rem; }
+.category { color: var(--purple); font-weight: 780; font-size: .88rem; }
+h3 { margin: .55rem 0 .7rem; font-size: clamp(1.35rem, 2vw, 1.7rem); }
+p { padding-bottom: 1rem; }
+.links { margin-top: auto; width: 100%; flex-wrap: wrap; gap: .25rem 1.25rem; border-top: 1px solid var(--line); padding-top: .6rem; }
+.links button { margin-right: auto; }
+.links a { color: var(--ink); }
+.links a:hover { color: var(--purple); }
+ul { padding-left: 1.25rem; color: var(--body); line-height: 1.65; }
+li + li { margin-top: .6rem; }
+li::marker { color: var(--purple); }
+.tools { font-weight: 750; padding-top: 1.35rem; font-size: .95rem; }
+dialog h2 { margin-top: .7rem; }
+@media(max-width: 780px) {
+  .grid { grid-template-columns: 1fr; gap: 1.4rem; }
+  .filters { max-width: 100%; }
+  .filters button { font-size: .875rem; padding: .55rem min(2.9vw, 1rem); }
+  .links { gap: .4rem .85rem; }
+  .text-link { font-size: .9rem; }
+  .heading { margin-bottom: 1.6rem; }
+}
+@media(max-width: 345px) {
+  .wide { display: none; }
+  .narrow { display: inline; }
+  .links button { margin-right: 0; }
+  .links { gap: .5rem; justify-content: space-between; }
+  .links a app-icon { display: none; }
+}
+@media(max-width: 420px) {
+  .filters { width: 100%; }
+  .filters button { padding-inline: .5rem; flex: auto; }
+}

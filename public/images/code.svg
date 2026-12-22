@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 246 214" fill="none">
+ <defs>
+  <linearGradient id="glass" x2=".4" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#f5efff"/></linearGradient>
+  <linearGradient id="violet" x2="1" y2="1"><stop stop-color="#a678ff"/><stop offset="1" stop-color="#6232db"/></linearGradient>
+ </defs>
+ <g>
+  <rect x="29" y="31" width="180" height="135" rx="18" fill="#c9b7ff"/>
+  <rect x="29" y="27" width="180" height="135" rx="18" fill="url(#glass)" stroke="white" stroke-width="3"/>
+  <path d="M30 58h177" stroke="#e4dcfa" stroke-width="2"/>
+  <circle cx="47" cy="43" r="4" fill="#fb8d77"/><circle cx="60" cy="43" r="4" fill="#ffca83"/><circle cx="73" cy="43" r="4" fill="#b19af3"/>
+  <g stroke-width="7" stroke-linecap="round"><path stroke="#af92f6" d="M50 80h53m10 0h23M65 114h48M50 131h28"/>
+  <path stroke="#dbcefb" d="M65 97h20m34 17h11m-39 17h35"/><path stroke="#ffab80" d="M99 97h52"/></g>
+  <g transform="translate(144 100) rotate(9 37 37)">
+   <rect width="75" height="75" y="4" rx="19" fill="#592acc"/>
+   <rect width="75" height="75" rx="19" fill="url(#violet)" stroke="#c3aaff" stroke-width="1.6"/>
+   <path d="m23 27-11 11 11 10m29-21 11 11-11 10m-10-28-10 35" stroke="white" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+  </g>
+ </g>
+</svg>

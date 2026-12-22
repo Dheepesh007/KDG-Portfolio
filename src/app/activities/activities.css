@@ -1,0 +1,5 @@
+section { background: linear-gradient(115deg, #fff0e8, #fcf9ff 52%, #f1ecff); }
+.wrap { display: grid; grid-template-columns: 36% 55%; gap: 9%; padding-block: clamp(3.4rem, 6vw, 5rem); }
+h3 { line-height: 1.35; margin-bottom: .8rem; }
+.text-link { margin-top: .7rem; }
+@media(max-width: 800px) { .wrap { grid-template-columns: 1fr; gap: 1.7rem; } }

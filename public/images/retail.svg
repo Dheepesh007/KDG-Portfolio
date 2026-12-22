@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 310" fill="none">
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c9bcff"/><stop offset="1" stop-color="#8454da"/></linearGradient>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ab8bff" stop-opacity=".55"/><stop offset="1" stop-color="#ab8bff" stop-opacity="0"/></linearGradient>
+ </defs>
+ <rect width="660" height="310" fill="url(#bg)"/><path d="M-50 231Q120 23 380 180T730 54" stroke="#f9e4ff" stroke-width="92" opacity=".17"/>
+ <g>
+ <rect x="96" y="38" width="468" height="234" rx="15" fill="#fafaff"/>
+ <path d="M111 38h35v234h-35q-15 0-15-15V53q0-15 15-15Z" fill="#2e214f"/>
+ <g fill="#ffd45e"><rect x="109" y="70" width="6" height="9" rx="1"/><rect x="117" y="64" width="6" height="15" rx="1"/><rect x="125" y="58" width="6" height="21" rx="1"/></g>
+ <g stroke="#8979af" stroke-width="5" stroke-linecap="round"><path d="M115 110h12m-12 24h12m-12 24h12m-12 24h12"/></g>
+ <g font-family="Arial,sans-serif" fill="#271840" font-weight="700"><text x="167" y="78" font-size="22">Retail sales</text></g>
+ <rect x="166" y="98" width="235" height="151" rx="10" fill="white" stroke="#ded8f9"/>
+ <path d="M184 130h199M184 162h199M184 194h199M184 226h199" stroke="#e4e1ef"/>
+ <path d="M184 204l23-29 27 13 26-35 26 19 19-31 33 17 20-10 25-28v106H184Z" fill="url(#area)"/>
+ <path d="M184 204l23-29 27 13 26-35 26 19 19-31 33 17 20-10 25-28" stroke="#7140e7" stroke-width="5" stroke-linejoin="round"/>
+ <circle cx="480" cy="155" r="46" stroke="#f3c5ad" stroke-width="22"/>
+ <circle cx="480" cy="155" r="46" stroke="#8250e3" stroke-width="22" stroke-dasharray="171 289" transform="rotate(-90 480 155)"/>
+ <circle cx="480" cy="155" r="46" stroke="#ff935e" stroke-width="22" stroke-dasharray="62 289" transform="rotate(130 480 155)"/>
+ <path d="M433 235h32m14 0h48" stroke="#e3dbfa" stroke-width="8" stroke-linecap="round"/>
+ </g>
+</svg>

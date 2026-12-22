@@ -1,0 +1,7 @@
+<a class="skip" href="#main">Skip to content</a>
+<app-navbar (enquire)="enquiry.open()" />
+<main id="main">
+  <router-outlet />
+</main>
+<app-footer (enquire)="enquiry.open()" />
+<app-enquiry #enquiry />

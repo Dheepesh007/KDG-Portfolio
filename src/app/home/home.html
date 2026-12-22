@@ -1,0 +1,40 @@
+<section id="home" class="hero" aria-labelledby="name">
+  <div class="art" aria-hidden="true">
+    <svg class="trail" viewBox="0 0 1260 380" preserveAspectRatio="none" fill="none">
+      <path d="M-30 238C22 98 130 86 230 143S415 161 346 107s-14 155 120 32" stroke="#a48bed" />
+      <path d="M1310 135c-95 210-260 139-344 89s-113-18-88 10 67-83-79-91" stroke="#db866f" />
+    </svg>
+    <img class="art-code" src="images/code.svg" alt="">
+    <img class="art-analytics" src="images/analytics.svg" alt="">
+  </div>
+  <div class="intro">
+    <div class="portrait">
+      <img src="images/Dheepu.webp" alt="Kuppam Dheepesh Gupta" width="176" height="176" fetchpriority="high">
+      <svg aria-hidden="true" viewBox="0 0 65 60" fill="none">
+        <path d="M24 11Q26 34 48 36Q26 38 24 60Q22 38 0 36Q22 34 24 11Z" fill="#ff956c"/>
+        <path d="M49 0Q50 14 64 15Q50 16 49 30Q48 16 34 15Q48 14 49 0Z" fill="#7f58ed"/>
+      </svg>
+    </div>
+    <p class="welcome"><span>Welcome to my portfolio</span></p>
+    <h1 id="name">{{ profile.name }}<span>.</span></h1>
+    <p class="roles">AI/ML Engineering Student</p>
+    <p class="interest">Seeking <strong>Web Developer</strong> and <strong>Data Analyst</strong> roles</p>
+    <div class="actions">
+      <a class="btn" href="#projects"><app-icon name="projects" [size]="18" />View projects</a>
+      <a class="btn secondary" [href]="profile.resume" download><app-icon name="file" [size]="19" />Download résumé</a>
+    </div>
+    <div class="social">
+      <a [href]="profile.github" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer"><app-icon name="github" [size]="23" /></a>
+      <a [href]="profile.linkedin" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><app-icon name="linkedin" [size]="23" /></a>
+      <a [href]="'mailto:' + profile.email" aria-label="Email Dheepesh" title="Email"><app-icon name="mail" [size]="23" /></a>
+    </div>
+    <a href="#projects" class="explore">
+      <span class="mouse" aria-hidden="true"></span>
+      Scroll to explore
+    </a>
+  </div>
+</section>
+<app-projects />
+<app-skills />
+<app-about />
+<app-activities />

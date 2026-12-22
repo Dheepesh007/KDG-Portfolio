@@ -1,0 +1,7 @@
+section { background: #f7f5ff; }
+.groups { display: grid; grid-template-columns: 1fr 1fr; gap: 7%; margin-top: 2.4rem; }
+h3 { display: flex; align-items: center; gap: .75rem; }
+app-icon { color: var(--purple); }
+ul { display: flex; gap: .65rem; flex-wrap: wrap; list-style: none; padding: 0; margin-top: 1.35rem; }
+li { font-weight: 650; font-size: .94rem; padding: .55rem .92rem; border-radius: 10px; background: white; border: 1px solid #e6e1f6; }
+@media(max-width: 750px) { .groups { grid-template-columns: 1fr; gap: 2.2rem; } }

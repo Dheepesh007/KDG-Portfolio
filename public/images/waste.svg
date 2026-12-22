@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 310">
+ <defs>
+  <linearGradient id="grad" x2="1" y2="1"><stop stop-color="#fbd9bf"/><stop offset="1" stop-color="#f69068"/></linearGradient>
+ </defs>
+ <rect width="660" height="310" fill="url(#grad)"/>
+ <g stroke="#ffead6" stroke-width="2" fill="none" opacity=".5"><circle cx="330" cy="155" r="190"/><circle cx="330" cy="155" r="216"/><circle cx="330" cy="155" r="248"/></g>
+ <g>
+  <circle cx="330" cy="155" r="124" fill="#fffcf7"/>
+  <circle cx="330" cy="155" r="97" fill="#f8f2ef" stroke="#f2e3da" stroke-width="4"/>
+  <g fill="none" stroke="#fff8ef" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><path d="M150 51v50q0 18 20 18t20-18V51M170 51v203m322 0V51q-31 19-31 107l31 6"/></g>
+  <circle cx="330" cy="155" r="76" fill="#ff8057"/><path d="M330 155V79a76 76 0 0 1 65.8 114Z" fill="#6040b3"/>
+  <path d="M330 155l-65.8 38a76 76 0 0 0 131.6 0Z" fill="#ffba4f"/>
+  <path d="M330 79v76l-66 38m66-38 66 38" stroke="#fffcf7" stroke-width="6" fill="none"/>
+  <circle cx="330" cy="155" r="39" fill="#fffcf7"/>
+  <path d="M350 134c0 35-17 47-35 35-12-22 9-29 35-35" fill="#6849c5"/>
+  <path d="M310 177l29-29" stroke="#33264f" stroke-width="4" stroke-linecap="round"/>
+ </g>
+</svg>

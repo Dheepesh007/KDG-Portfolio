@@ -1,0 +1,22 @@
+<footer id="contact">
+  <div class="wrap">
+    <div class="section contact">
+      <div>
+        <h2>Let’s connect</h2>
+        <p>I’m open to Web Developer and Data Analyst roles.</p>
+        <button class="btn" aria-haspopup="dialog" (click)="enquire.emit()">
+          <app-icon name="mail" />Quick enquiry
+        </button>
+      </div>
+      <div class="details">
+        <a [href]="'mailto:' + profile.email"><app-icon name="mail" />{{ profile.email }}</a>
+        <a [href]="profile.phoneLink"><app-icon name="phone" />{{ profile.phone }}</a>
+        <div>
+          <a [href]="profile.github" target="_blank" rel="noopener noreferrer"><app-icon name="github" />GitHub</a>
+          <a [href]="profile.linkedin" target="_blank" rel="noopener noreferrer"><app-icon name="linkedin" />LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="bottom"><span>© {{ profile.name }}</span><a href="#home">Back to top</a></div>
+  </div>
+</footer>

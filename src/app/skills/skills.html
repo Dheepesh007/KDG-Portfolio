@@ -1,0 +1,15 @@
+<section id="skills" class="section" aria-labelledby="skills-title">
+  <div class="wrap">
+    <h2 id="skills-title">Technical skills</h2>
+    <div class="groups">
+      @for (group of groups; track group.title) {
+        <div>
+          <h3><app-icon [name]="group.icon" [size]="26" />{{ group.title }}</h3>
+          <ul>
+            @for (skill of group.skills; track skill) { <li>{{ skill }}</li> }
+          </ul>
+        </div>
+      }
+    </div>
+  </div>
+</section>

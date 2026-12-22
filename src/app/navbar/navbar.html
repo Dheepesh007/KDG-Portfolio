@@ -1,0 +1,19 @@
+<header>
+  <div class="wrap bar">
+    <a href="#home" class="brand" aria-label="Kuppam Dheepesh Gupta, home" (click)="closeMenu()">K<span>D</span>G</a>
+    <button class="toggle" aria-controls="navigation" [attr.aria-expanded]="menuOpen()"
+      [attr.aria-label]="menuOpen() ? 'Close menu' : 'Open menu'" (click)="menuOpen.set(!menuOpen())">
+      <app-icon [name]="menuOpen() ? 'close' : 'menu'" [size]="24" />
+    </button>
+    <nav id="navigation" [class.open]="menuOpen()" aria-label="Main">
+      @for (link of links; track link.id) {
+        <a [href]="'#' + link.id" (click)="closeMenu()"
+          [attr.aria-current]="active() === link.id ? 'location' : null">{{ link.name }}</a>
+      }
+    </nav>
+    <button class="btn" aria-haspopup="dialog" (click)="closeMenu(); enquire.emit()">
+      <app-icon name="mail" [size]="18" /> Quick enquiry
+    </button>
+  </div>
+  @if (menuOpen()) { <button tabindex="-1" aria-label="Dismiss menu" class="shade" (click)="closeMenu()"></button> }
+</header>
