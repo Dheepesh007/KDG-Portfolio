@@ -24,7 +24,7 @@
             <button class="text-link" aria-haspopup="dialog" (click)="selected.set(project); info.showModal()"
               [attr.aria-label]="'View details for ' + project.title">View details</button>
             @if (project.live) {
-              <a [href]="project.live" target="_blank" rel="noopener noreferrer" class="text-link"><app-icon name="globe" [size]="17" />Live site</a>
+              <a [href]="project.live" target="https://kdgupta.site/" rel="noopener noreferrer" class="text-link"><app-icon name="globe" [size]="17" />Live site</a>
             }
             @if (project.github) {
               <a [href]="project.github" target="_blank" rel="noopener noreferrer" class="text-link"
